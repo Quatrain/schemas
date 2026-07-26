@@ -1,4 +1,4 @@
-# Quatrain Schemas (`@quatrain/schemas`)
+# Quatrain Schema (`@quatrain/schema`)
 
 > Official JSON Schema Specifications repository for the Quatrain Ecosystem (Core, CoreApps, Tycho, Modaka Skills).
 
@@ -21,7 +21,7 @@ All schemas are hosted on GitHub Pages and accessible via custom domain URLs:
 .
 ├── CNAME                         # Custom domain setup (schema.quatrain.dev)
 ├── LICENSE.md                    # MIT License
-├── package.json                  # Package manifest
+├── package.json                  # Package manifest (@quatrain/schema)
 ├── README.md                     # Documentation
 └── v1/
     └── package-interchange.json  # Package Interchange & App Composition Schema v1
