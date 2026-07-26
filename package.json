@@ -1,0 +1,18 @@
+{
+  "name": "@quatrain/schemas",
+  "version": "1.0.0",
+  "description": "Official JSON Schema Specifications for Quatrain packages, skills, UX components, and recipes.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/quatrain/schemas.git"
+  },
+  "keywords": [
+    "quatrain",
+    "json-schema",
+    "package-interchange",
+    "skills",
+    "tycho",
+    "specification"
+  ]
+}
